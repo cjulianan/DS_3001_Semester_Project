@@ -4,9 +4,7 @@ Fork this repository once for your team and use the fork as the single record of
 
 ## Project information
 
-- **Project title:** Using CO2 PPM to
-Predict Extreme Weather
-Pattens
+- **Project title:** Using Greenhouse Gases and Climate Indices to Predict Extreme Weather Pattens
 - **Team members:** Sherlock Chen, Edward Christopher, Henry Fong
 - **Repository URL:** https://github.com/cjulianan/DS_3001_Semester_Project
 
